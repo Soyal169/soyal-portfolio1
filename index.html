@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Soyal Shrestha | Backend Developer & Software Engineer</title>
+    
+    <!-- Meta tags for SEO -->
+    <meta name="description" content="Portfolio of Soyal Shrestha, a Backend Developer & Software Engineer specializing in Python, Django, REST APIs, databases, and scalable systems. Learn about my work, travel stories, and gaming.">
+    <meta name="keywords" content="Soyal Shrestha, Backend Developer, Software Engineer, Python, Django, PHP, Laravel, API Developer, System Design, Nepal Travel, Gaming">
+    <meta name="author" content="Soyal Shrestha">
+    
+    <!-- Link to external stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Reading Progress Bar -->
+    <div id="reading-progress"></div>
+
+    <!-- Navigation Header -->
+    <header>
+        <div class="nav-container">
+            <a href="#hero" class="logo">
+                <span class="logo-symbol">&lt;</span>Soyal.S<span class="logo-symbol">/&gt;</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#dashboard" class="nav-link">Dashboard</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#roadmap" class="nav-link">Roadmap</a>
+                <a href="#blog" class="nav-link">Blog</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+            
+            <div class="nav-actions">
+                <button class="cmd-palette-btn" id="open-cmd-palette" title="Open Command Palette (Ctrl+K)">
+                    <i data-lucide="terminal"></i>
+                    <span>Menu</span>
+                    <span class="kbd-shortcut">Ctrl+K</span>
+                </button>
+                
+                <button class="theme-toggle-btn" id="theme-toggle" aria-label="Toggle Light/Dark Theme">
+                    <i data-lucide="sun" id="sun-icon" style="display: none;"></i>
+                    <i data-lucide="moon" id="moon-icon"></i>
+                </button>
+                
+                <button class="mobile-menu-btn" id="mobile-menu-trigger" aria-label="Open navigation menu">
+                    <i data-lucide="menu"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Nav Menu Overlay -->
+    <div class="modal-overlay" id="mobile-menu-overlay">
+        <div class="modal-window" style="max-width: 320px; height: auto;">
+            <div class="modal-header">
+                <h3>Navigation</h3>
+                <button class="modal-close-btn" id="close-mobile-menu"><i data-lucide="x"></i></button>
+            </div>
+            <div class="modal-body" style="display: flex; flex-direction: column; gap: 1.5rem; text-align: center; padding: 2rem;">
+                <a href="#about" class="mobile-nav-link">About</a>
+                <a href="#dashboard" class="mobile-nav-link">Dashboard</a>
+                <a href="#skills" class="mobile-nav-link">Skills</a>
+                <a href="#projects" class="mobile-nav-link">Projects</a>
+                <a href="#roadmap" class="mobile-nav-link">Roadmap</a>
+                <a href="#blog" class="mobile-nav-link">Blog</a>
+                <a href="#contact" class="mobile-nav-link">Contact</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content wrapper -->
+    <main>
+        
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-content">
+                        <div class="hero-badge">
+                            <span class="hero-pulse"></span>
+                            <span>Available for Remote Opportunities</span>
+                        </div>
+                        <h1 class="hero-name">Soyal Shrestha</h1>
+                        <h2 class="hero-title">Backend Developer & <span>Software Engineer</span></h2>
+                        <h3 class="hero-subtitle">Building scalable APIs, backend systems, and software solutions.</h3>
+                        <p class="hero-desc">
+                            I design and build reliable backend applications, REST APIs, database-driven systems, and developer-focused solutions while continuously expanding my expertise in Python, Django, system design, and software architecture.
+                        </p>
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn-primary"><i data-lucide="code"></i> View Projects</a>
+                            <a href="#resume" class="btn btn-secondary"><i data-lucide="file-text"></i> Resume</a>
+                            <a href="#blog" class="btn btn-secondary"><i data-lucide="book-open"></i> Read Blog</a>
+                            <a href="#contact" class="btn btn-secondary"><i data-lucide="mail"></i> Contact Me</a>
+                        </div>
+                    </div>
+                    
+                    <!-- Developer Terminal Emulator -->
+                    <div class="terminal-container">
+                        <div class="terminal-window">
+                            <div class="terminal-header">
+                                <div class="terminal-dots">
+                                    <span class="dot dot-red"></span>
+                                    <span class="dot dot-yellow"></span>
+                                    <span class="dot dot-green"></span>
+                                </div>
+                                <div class="terminal-title">soyal@engine-hub:~</div>
+                                <div style="width: 42px;"></div> <!-- placeholder balance -->
+                            </div>
+                            <div class="terminal-body" id="terminal-screen">
+                                <div class="terminal-output">Welcome to Soyal Shrestha's portfolio shell.
+Type 'help' to see list of available commands.</div>
+                                <div class="terminal-line">
+                                    <span class="terminal-prompt">soyal@engine-hub:~$</span>
+                                    <input type="text" class="terminal-input" id="terminal-cmd-input" autofocus autocomplete="off" spellcheck="false" placeholder="run command...">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section id="about">
+            <div class="container section-container">
+                <div class="section-header">
+                    <span class="section-tag">/core/profile</span>
+                    <h2 class="section-title">The Engineering Journey</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="about-highlight">
+                            I build systems that sit in the background but do all the heavy lifting. My focus is on writing maintainable, clean code, optimizing queries, and engineering reliable REST APIs.
+                        </p>
+                        <p>
+                            Starting my professional journey with PHP and Laravel, I learned the core concepts of the Model-View-Controller (MVC) pattern, web authentication, relational databases, and request handling lifecycle. Over time, I grew fascinated by structural design principles, the SOLID patterns, and high-volume data storage, which led me to dive deeper into systems engineering.
+                        </p>
+                        <p>
+                            Currently, I am expanding my skills in the Python and Django ecosystem, learning advanced system design principles, concurrent task processing, and database tuning to evolve into an all-round backend architect. My objective is simple: solve complex problems with elegant, scalable code.
+                        </p>
+                    </div>
+                    <div class="about-features">
+                        <div class="about-feature-card">
+                            <div class="about-feature-title">
+                                <i data-lucide="cpu" class="dash-icon"></i>
+                                <span>Problem Solver</span>
+                            </div>
+                            <p class="about-desc">Approaching challenges logically, analyzing bottlenecks, and building clean solutions.</p>
+                        </div>
+                        <div class="about-feature-card">
+                            <div class="about-feature-title">
+                                <i data-lucide="layers" class="dash-icon"></i>
+                                <span>System Architecture</span>
+                            </div>
+                            <p class="about-desc">Designing decoupled, clean, and SOLID software structures for testability and growth.</p>
+                        </div>
+                        <div class="about-feature-card">
+                            <div class="about-feature-title">
+                                <i data-lucide="database" class="dash-icon"></i>
+                                <span>Data Consistency</span>
+                            </div>
+                            <p class="about-desc">Creating efficient database schemas, query optimizations, and indices in MySQL and PostgreSQL.</p>
+                        </div>
+                        <div class="about-feature-card">
+                            <div class="about-feature-title">
+                                <i data-lucide="trending-up" class="dash-icon"></i>
+                                <span>Constant Learner</span>
+                            </div>
+                            <p class="about-desc">Actively exploring Python, Django, Docker, microservices, and distributed task queues.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- DEVELOPER DASHBOARD -->
+        <section id="dashboard">
+            <div class="container section-container">
+                <div class="section-header">
+                    <span class="section-tag">/system/stats</span>
+                    <h2 class="section-title">Developer Dashboard</h2>
+                </div>
+                
+                <div class="dashboard-grid">
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <span class="dash-card-title">GitHub Contributions</span>
+                            <i data-lucide="git-pull-request" class="dash-icon"></i>
+                        </div>
+                        <div class="dash-metric" id="dash-contributions">847</div>
+                        <div class="dash-subtitle">Commits, PRs, and reviews in the last year</div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <span class="dash-card-title">Learning Track Progress</span>
+                            <i data-lucide="compass" class="dash-icon"></i>
+                        </div>
+                        <div class="dash-metric" id="dash-learning-pct">74%</div>
+                        <div class="dash-subtitle">Roadmap objectives completed</div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <span class="dash-card-title">System Uptime</span>
+                            <i data-lucide="shield-check" class="dash-icon"></i>
+                        </div>
+                        <div class="dash-metric">99.9%</div>
+                        <div class="dash-subtitle">Reliable solutions & operational consistency</div>
+                    </div>
+                    <div class="dash-card">
+                        <div class="dash-card-header">
+                            <span class="dash-card-title">Visitor Count</span>
+                            <i data-lucide="eye" class="dash-icon"></i>
+                        </div>
+                        <div class="dash-metric" id="visitor-count">103,482</div>
+                        <div class="dash-subtitle">Unique engineering nodes connected</div>
+                    </div>
+                    
+                    <!-- GitHub Contribution Grid Visualizer -->
+                    <div class="dash-card github-grid-container">
+                        <div class="github-activity">
+                            <div class="dash-card-header" style="margin-bottom: 0.5rem;">
+                                <span class="dash-card-title">GitHub Contribution History (Mock Tracker)</span>
+                                <i data-lucide="github" class="dash-icon"></i>
+                            </div>
+                            <div class="github-grid" id="github-contributions-grid">
+                                <!-- Cells generated by Javascript -->
+                            </div>
+                            <div class="github-labels">
+                                <span>Less</span>
+                                <div>
+                                    <span style="display:inline-block; width:10px; height:10px; background-color:rgba(255, 255, 255, 0.05); margin-right: 2px;"></span>
+                                    <span style="display:inline-block; width:10px; height:10px; background-color:#0e4429; margin-right: 2px;"></span>
+                                    <span style="display:inline-block; width:10px; height:10px; background-color:#006d32; margin-right: 2px;"></span>
+                                    <span style="display:inline-block; width:10px; height:10px; background-color:#26a641; margin-right: 2px;"></span>
+                                    <span style="display:inline-block; width:10px; height:10px; background-color:#39d353;"></span>
+                                </div>
+                                <span>More</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTERACTIVE SKILLS SECTION -->
+        <section id="skills">
+            <div class="container section-container">
+                <div class="section-header">
+                    <span class="section-tag">/stack/capabilities</span>
+                    <h2 class="section-title">Core Competencies</h2>
+                </div>
+                
+                <div class="skills-tab-nav" id="skills-tabs">
+                    <button class="skills-tab-btn active" data-tab="backend">Backend Engineering</button>
+                    <button class="skills-tab-btn" data-tab="databases">Database Technologies</button>
+                    <button class="skills-tab-btn" data-tab="swe">Software Engineering</button>
+                    <button class="skills-tab-btn" data-tab="infra">Infrastructure & Tools</button>
+                    <button class="skills-tab-btn" data-tab="cs">Computer Science</button>
+                </div>
+                
+                <div class="skills-tab-contents">
+                    <!-- Backend Tab -->
+                    <div class="skills-tab-content active" id="skills-backend">
+                        <div class="skills-grid" id="skills-grid-backend">
+                            <!-- Injected by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <!-- Databases Tab -->
+                    <div class="skills-tab-content" id="skills-databases">
+                        <div class="skills-grid" id="skills-grid-databases">
+                            <!-- Injected by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <!-- Software Engineering Tab -->
+                    <div class="skills-tab-content" id="skills-swe">
+                        <div class="skills-grid" id="skills-grid-swe">
+                            <!-- Injected by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <!-- Infra Tab -->
+                    <div class="skills-tab-content" id="skills-infra">
+                        <div class="skills-grid" id="skills-grid-infra">
+                            <!-- Injected by JavaScript -->
+                        </div>
+                    </div>
+                    
+                    <!-- CS Tab -->
+                    <div class="skills-tab-content" id="skills-cs">
+                        <div class="skills-grid" id="skills-grid-cs">
+                            <!-- Injected by JavaScript -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FEATURED PROJECTS SECTION -->
+        <section id="projects">
+            <div class="container section-container">
+                <div class="projects-header">
+                    <div class="section-header" style="margin-bottom: 0;">
+                        <span class="section-tag">/repository/systems</span>
+                        <h2 class="section-title">Featured Solutions</h2>
+                    </div>
+                    <div class="projects-filter" id="projects-filters">
+                        <button class="filter-btn active" data-filter="all">All Systems</button>
+                        <button class="filter-btn" data-filter="backend">Backend Systems</button>
+                        <button class="filter-btn" data-filter="api">REST APIs</button>
+                        <button class="filter-btn" data-filter="laravel">Laravel Apps</button>
+                        <button class="filter-btn" data-filter="python">Python Projects</button>
+                        <button class="filter-btn" data-filter="automation">Automation</button>
+                        <button class="filter-btn" data-filter="database">Databases</button>
+                    </div>
+                </div>
+                
+                <div class="projects-grid" id="projects-list-grid">
+                    <!-- Cards will be generated and injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- LEARNING ROADMAP -->
+        <section id="roadmap">
+            <div class="container section-container">
+                <div class="section-header">
+                    <span class="section-tag">/roadmap/future</span>
+                    <h2 class="section-title">Growth Vector & Roadmap</h2>
+                </div>
+                
+                <div class="roadmap-timeline" id="roadmap-list-timeline">
+                    <!-- Timeline items generated and injected by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- BLOGS & PERSONAL HUB SECTION -->
+        <section id="blog">
+            <div class="container section-container">
+                <div class="blogs-header">
+                    <div class="section-header" style="margin-bottom: 0;">
+                        <span class="section-tag">/hub/knowledge-base</span>
+                        <h2 class="section-title">Blogs, Travel & Gaming logs</h2>
+                    </div>
+                    <div style="display: flex; gap: 1rem; align-items: center; flex-wrap: wrap;">
+                        <div class="blog-search-bar">
+                            <i data-lucide="search" class="cmd-palette-search-icon"></i>
+                            <input type="text" id="blog-search" class="blog-search-input" placeholder="Search articles...">
+                        </div>
+                        <div class="blog-tabs-nav" id="blog-category-tabs">
+                            <button class="blog-tab-btn active" data-category="all">All Content</button>
+                            <button class="blog-tab-btn" data-category="engineering">Engineering</button>
+                            <button class="blog-tab-btn" data-category="travel">Travel</button>
+                            <button class="blog-tab-btn" data-category="gaming">Gaming</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="blog-list" id="blog-grid-list">
+                    <!-- Blog cards generated by JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- RESUME SECTION -->
+        <section id="resume">
+            <div class="container section-container">
+                <div class="section-header">
+                    <span class="section-tag">/profile/credentials</span>
+                    <h2 class="section-title">Curriculum Vitae</h2>
+                </div>
+                
+                <div class="resume-layout">
+                    <div class="resume-sidebar">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&q=80&w=400" alt="Soyal Shrestha" class="resume-avatar" id="avatar-img">
+                        <div class="resume-info">
+                            <h3>Soyal Shrestha</h3>
+                            <div class="resume-job-title">Backend Developer & Software Engineer</div>
+                            <p>Designing clean, secure, and performant server infrastructures, APIs, and data layers.</p>
+                        </div>
+                        <div>
+                            <button class="btn btn-primary" id="download-cv"><i data-lucide="download"></i> Download Full Resume</button>
+                        </div>
+                    </div>
+                    
+                    <div class="resume-main-timeline">
+                        <div class="resume-timeline-wrapper">
+                            <h3 class="resume-timeline-title"><i data-lucide="briefcase" class="dash-icon"></i> Experience</h3>
+                            
+                            <div class="resume-timeline-item">
+                                <span class="resume-time">2024 - Present</span>
+                                <div class="resume-role">Software Engineer (Backend Focus)</div>
+                                <div class="resume-org">Open-Source & Independent Building</div>
+                                <p class="resume-timeline-desc">Focusing on modern python programming, scalable backend integration, and database structure design.</p>
+                                <ul class="resume-timeline-bullets">
+                                    <li>Architected decoupled systems to manage automated background workers using queue systems.</li>
+                                    <li>Built secure authentication & authorization protocols for multiple APIs.</li>
+                                    <li>Optimized database engines by creating specific index tables and writing optimized complex SQL queries.</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="resume-timeline-item">
+                                <span class="resume-time">2022 - 2024</span>
+                                <div class="resume-role">Backend Developer (PHP & Laravel)</div>
+                                <div class="resume-org">Web Solutions & Software Agency</div>
+                                <p class="resume-timeline-desc">Engineered high-performance web structures, application components, and APIs using the Laravel platform.</p>
+                                <ul class="resume-timeline-bullets">
+                                    <li>Built RESTful endpoint channels for mobile application consumption.</li>
+                                    <li>Leveraged PHP features to build cleaner object-oriented systems implementing design patterns.</li>
+                                    <li>Managed code deploys, Linux setups, and local Docker developer setups.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        
+                        <div class="resume-timeline-wrapper" style="margin-top: 3rem;">
+                            <h3 class="resume-timeline-title"><i data-lucide="graduation-cap" class="dash-icon"></i> Education</h3>
+                            <div class="resume-timeline-item">
+                                <span class="resume-time">2019 - 2023</span>
+                                <div class="resume-role">Bachelor of Science in Computer Science & Information Technology</div>
+                                <div class="resume-org">Tribhuvan University, Nepal</div>
+                                <p class="resume-timeline-desc">Studied Core Computer Science theories including Data Structures, Algorithm analysis, Database management, Networking, and Software Engineering principles.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CONTACT AREA -->
+        <section id="contact">
+            <div class="container section-container">
+                <div class="section-header" style="text-align: center;">
+                    <span class="section-tag">/connection/handshake</span>
+                    <h2 class="section-title" style="display:block;">Get In Touch</h2>
+                    <p style="max-width: 600px; margin: 1rem auto 0 auto;">Whether you want to discuss system design, Python engineering, database query tuning, or have a gaming/hiking story to share, feel free to reach out!</p>
+                </div>
+                
+                <div class="contact-container">
+                    <div class="contact-links">
+                        <a href="https://github.com" target="_blank" class="contact-card">
+                            <i data-lucide="github" class="contact-card-icon"></i>
+                            <span class="contact-card-title">GitHub</span>
+                            <span class="contact-card-subtitle">@soyal-shrestha</span>
+                        </a>
+                        <a href="https://linkedin.com" target="_blank" class="contact-card">
+                            <i data-lucide="linkedin" class="contact-card-icon"></i>
+                            <span class="contact-card-title">LinkedIn</span>
+                            <span class="contact-card-subtitle">Soyal Shrestha</span>
+                        </a>
+                        <a href="mailto:soyal@example.com" class="contact-card">
+                            <i data-lucide="mail" class="contact-card-icon"></i>
+                            <span class="contact-card-title">Email</span>
+                            <span class="contact-card-subtitle">soyal@example.com</span>
+                        </a>
+                        <button class="contact-card" id="contact-cv-trigger" style="width: 140px;">
+                            <i data-lucide="file-text" class="contact-card-icon"></i>
+                            <span class="contact-card-title">Resume</span>
+                            <span class="contact-card-subtitle">Download PDF</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p class="footer-text">© 2026 Soyal Shrestha. Built with HTML, CSS, and Vanilla JavaScript. Engineered with care.</p>
+        </div>
+    </footer>
+
+    <!-- COMMAND PALETTE MODAL -->
+    <div class="modal-overlay" id="cmd-palette-overlay">
+        <div class="modal-window cmd-palette-modal">
+            <div class="cmd-palette-input-wrapper">
+                <i data-lucide="search" class="cmd-palette-search-icon"></i>
+                <input type="text" class="cmd-palette-input" id="cmd-palette-input" placeholder="Type a command or section name..." autocomplete="off" spellcheck="false">
+                <button class="modal-close-btn" id="close-cmd-palette"><i data-lucide="x"></i></button>
+            </div>
+            <div class="cmd-palette-results" id="cmd-palette-results">
+                <!-- Command results will be injected here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- DETAILS MODAL (FOR BLOGS / PROJECTS DETAIL VIEWS) -->
+    <div class="modal-overlay" id="details-overlay">
+        <div class="modal-window details-modal">
+            <div class="modal-header">
+                <div>
+                    <h3 class="details-modal-title" id="details-title">Project or Blog Title</h3>
+                    <div class="details-meta" id="details-meta-data">Category • Date</div>
+                </div>
+                <button class="modal-close-btn" id="close-details-modal"><i data-lucide="x"></i></button>
+            </div>
+            <div class="modal-body" id="details-body-content">
+                <!-- Detailed content injected by Javascript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to app logic -->
+    <script src="app.js"></script>
+</body>
+</html>
